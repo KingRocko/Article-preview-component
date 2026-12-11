@@ -103,7 +103,7 @@
 
         /* The em value always relates to the font size of the element it is applied to, not to the root font size. Formula (only as example): %-value / 100 = em */
         /* TODO: Letter spacing has to be verified during implementation */
-        --letter-spacing-semiwide: 0.012em;
+        --letter-spacing-semiwide: 0.0125em;
         --letter-spacing-wide: 0.025em;
         --letter-spacing-widest: 0.25em;
 
@@ -123,7 +123,39 @@
 
     /* Semantic Properties */
     :root {
+        
+        --color-bg-body: var(--color-grey-200);
+        --color-bg-card: var(--color-white);
+        --color-bg-button: var(--color-grey-200);
+        --color-bg-button-hover: var(--color-grey-500);
+        --color-bg-share: var(--color-grey-900);
 
+        /* TODO: evaluate the correct value during the building process */
+        --color-shadow-card: var(--color-grey-400);
+
+        --color-text-heading: var(--color-grey-900);
+        --color-text-author: var(--color-grey-900);
+        --color-text-base: var(--color-grey-500);
+        --color-text-date: var(--color-grey-400);
+        --color-text-share: var(--color-grey-400);
+
+        --font-family-base: var(--font-family-manrope);
+
+        --font-size-heading: var(--font-size-250);
+        --font-size-base: var(--font-size-163);
+
+        --font-weight-heading: var(--font-weight-bold);
+        --font-weight-author: var(--font-weight-bold);
+        --font-weight-base: var(--font-weight-medium);
+        --font-weight-share: var(--font-weight-regular);
+
+        --line-height-heading: var(--line-height-semitight);
+        --line-height-base: var(--line-height-snug);
+
+        --letter-spacing-base: var(--letter-spacing-semiwide);
+        --letter-spacing-share: var(--letter-spacing-widest);
+
+        --border-radius-card: var(--border-radius-125);
     }
 
     body {
