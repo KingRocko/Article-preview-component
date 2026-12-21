@@ -353,6 +353,7 @@
         inline-size: 35px;
         block-size: 35px;
         border: 0;
+        background-color: var(--color-bg-button);
         cursor: pointer;
     }
 
