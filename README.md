@@ -15,8 +15,6 @@ improve your coding skills by building realistic projects.
     - [Continued development](#continued-development)
 - [Author](#author)
 
-**Note: Delete this note and update the table of contents based on what sections you keep.**
-
 ## Overview
 
 ### The challenge
@@ -135,6 +133,10 @@ repositioned.
 This approach helped me gain a better understanding of the relationship between relative positioning, wrapper dimensions, overflow, and the normal document flow.
 
 I'm particularly happy that I was able to use the same HTML structure for both layout variations without duplicating the share bar or its functionality.
+
+Another requirement of this challenge was to implement a hover state for the share button. I deliberately used the same visual styling for both the hover state and the active state, changing the
+background color of the button and the color of the share icon. This provides immediate visual feedback when hovering over the button while maintaining a consistent appearance when the share bar is
+open.
 
 I also tested the implementation in Chrome, Edge, Safari, and Firefox, and the solution appears to work reliably across all four browsers.
 
