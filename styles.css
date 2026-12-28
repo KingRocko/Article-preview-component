@@ -189,7 +189,7 @@
 
         @media (width > 72em) {
             object-position: left center;
-            block-size: 297px;
+            block-size: 280px;
             inline-size: 285px;
         }
     }
@@ -231,7 +231,7 @@
         font-weight: var(--font-weight-base);
         line-height: var(--line-height-base);
         color: var(--color-text-base);
-        margin-block-end: var(--space-600);
+        margin-block-end: var(--space-300);
     }
 
     .article-footer {
@@ -367,7 +367,7 @@
             filter: brightness(0) invert(1);
         }
     }
-    
+
     .active {
 
         .share-bar {
